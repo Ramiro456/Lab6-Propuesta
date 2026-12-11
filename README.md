@@ -37,3 +37,7 @@ A partir de este análisis se sacaron algunas funcionalidades y criterios de dis
 * **Notificaciones de novedades e inconvenientes** *(Moovit/Transit)*: Enviar alertas y avisos en tiempo real para informar a los usuarios sobre desvíos, demoras, paros o interrupciones en el servicio.
 * **Reportes colaborativos de ocupacion** *(Google Maps(Opcional))*: Evaluar la incorporación de reportes o comentarios de los propios pasajeros en tiempo real indicando qué tan lleno circula el colectivo.
 * **Búsqueda directa por línea** *(Cuando Subo)*: Permitir filtrar y consultar rápidamente cualquier línea específica para ver su recorrido, paradas y horarios.
+
+
+### Diseño de Interfaces
+https://www.figma.com/design/trNkddEhEn5S4yN9btOdYJ/Lab6---Final?node-id=0-1&t=DFAIVJf56cvHNOoD-1
